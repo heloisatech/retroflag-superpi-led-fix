@@ -10,6 +10,9 @@
 **Developer:** Heloisa Lima
 
 > [!NOTE]
+> The developer was notified, and It will already be fixed in **Batocera v45**.
+
+> [!NOTE]
 > Developed for the RetroFlag SUPERPi Case running Batocera v44 on Raspberry Pi 3. The LED fix was confirmed on this hardware by the developer.
 
 ---
